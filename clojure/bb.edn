@@ -13,7 +13,7 @@
                                                       "resources/aoc"
                                                       "target"
                                                       "test/cljd-out"])}
-         spec        {:extra-deps {speclj/speclj {:mvn/version "3.12.0"}}
+         spec        {:extra-deps {speclj/speclj {:mvn/version "3.13.1"}}
                       :requires   ([speclj.main :as main])
                       :task       (apply main/-main "-c" "spec" "-p" "src" *command-line-args*)}
          test        {:extra-paths ["test"]
