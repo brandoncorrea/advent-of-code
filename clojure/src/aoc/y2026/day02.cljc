@@ -4,7 +4,7 @@
 (def path (map-indexed vector (cycle colors)))
 
 (def reverse-color-index
-  (->> (reverse (take (count colors) (rest path)))
+  (->> (take (count colors) (rest path))
        (reduce (fn [m [idx color]] (assoc m color (- idx))) {})))
 
 (defn walk-to [path destination]
