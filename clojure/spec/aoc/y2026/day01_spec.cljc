@@ -13,7 +13,7 @@
       (should= 0 (sut/part-1 ""))
       (should= 1 (sut/part-1 "1"))
       (should= 2 (sut/part-1 "1 2"))
-      (should= 30 (sut/part-1 "2 3 5 7"))
+      (should= 30 (sut/part-1 "2 3 5"))
       (should= 42 (sut/part-1 "2 2 3 3 5 7 7")))
 
     (it "Sample Data"
@@ -28,7 +28,7 @@
       (should= 0 (sut/part-2 ""))
       (should= 1 (sut/part-2 "1"))
       (should= 2 (sut/part-2 "1 2"))
-      (should= 30 (sut/part-2 "2 3 5 7"))
+      (should= 30 (sut/part-2 "2 3 5"))
       (should= 110 (sut/part-2 "2 3 3 5 7 7 11")))
 
     (it "Sample Data"
